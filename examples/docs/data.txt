@@ -1,0 +1,1 @@
+The fictional Atlas data pipeline validates schema, checks missing values, and quarantines invalid records. Daily ingestion begins at 06:00 UTC.
