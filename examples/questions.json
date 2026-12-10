@@ -1,0 +1,51 @@
+[
+  {
+    "question": "When does deployment happen?",
+    "sources": [
+      "deployment.txt"
+    ]
+  },
+  {
+    "question": "How does rollback work?",
+    "sources": [
+      "deployment.txt"
+    ]
+  },
+  {
+    "question": "How are invalid records handled?",
+    "sources": [
+      "data.txt"
+    ]
+  },
+  {
+    "question": "When does daily ingestion begin?",
+    "sources": [
+      "data.txt"
+    ]
+  },
+  {
+    "question": "What is the response target for urgent incidents?",
+    "sources": [
+      "support.txt"
+    ]
+  },
+  {
+    "question": "Where are API credentials stored?",
+    "sources": [
+      "security.txt"
+    ]
+  },
+  {
+    "question": "What authentication is required?",
+    "sources": [
+      "security.txt"
+    ]
+  },
+  {
+    "question": "Which documents cover approvals and credentials?",
+    "sources": [
+      "deployment.txt",
+      "security.txt"
+    ]
+  }
+]
