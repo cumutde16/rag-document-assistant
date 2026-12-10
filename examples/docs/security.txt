@@ -1,0 +1,1 @@
+The fictional Atlas access policy requires multifactor authentication. API credentials are stored in a secrets manager and rotated quarterly.
