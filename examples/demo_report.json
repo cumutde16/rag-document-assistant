@@ -1,0 +1,74 @@
+{
+  "k": 2,
+  "cases": 8,
+  "mean_recall": 1,
+  "mrr": 1,
+  "details": [
+    {
+      "question": "When does deployment happen?",
+      "retrieved": [
+        "deployment.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "How does rollback work?",
+      "retrieved": [
+        "deployment.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "How are invalid records handled?",
+      "retrieved": [
+        "data.txt",
+        "security.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "When does daily ingestion begin?",
+      "retrieved": [
+        "data.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "What is the response target for urgent incidents?",
+      "retrieved": [
+        "support.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "Where are API credentials stored?",
+      "retrieved": [
+        "security.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "What authentication is required?",
+      "retrieved": [
+        "security.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    },
+    {
+      "question": "Which documents cover approvals and credentials?",
+      "retrieved": [
+        "deployment.txt",
+        "security.txt"
+      ],
+      "recall": 1,
+      "reciprocal_rank": 1
+    }
+  ]
+}
