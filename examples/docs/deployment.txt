@@ -1,0 +1,1 @@
+The fictional Atlas team deploys on Tuesdays. Deployment requires two approvals and a passing test suite. Rollback uses the previous tagged release.
